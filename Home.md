@@ -1,0 +1,9 @@
+Welcome to the Another LLM Translator wiki!
+
+Another LLM Translator 是针对现有翻译工作台应用的不足之处，完全Vibe Coding实现的翻译工作台替代产品。
+
+在设计之初本应用就面向更强的可扩展性进行设计和优化，并对喜欢躺在床上不在电脑旁的朋友们也设计了局域网访问支持和移动端页面兼容。
+
+Document Adapter的设计更是高度为EPUB等带格式文件优化，在保持Segment处理结构的同时，更能够兼容处理特定格式保持和导入导出转换。
+
+针对跨文件跨章节可能导致的翻译混淆，本应用也允许用户关闭跨文件Chunk组合，以避免章节主角切换导致的人称翻译错误等问题。
